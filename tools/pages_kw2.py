@@ -27,7 +27,7 @@ faqs=[('Where can I get custom fishing shirts with my logo?','CrewWear Custom ma
 ('How long do custom fishing shirts take?','Usually 15 to 20 days after design approval and deposit. Order early if you have a tournament date.')]),
 
 dict(slug='construction-crew-shirts',root=True,
-title='Custom Construction Shirts for Your Crew',
+title='Custom Construction Worker Uniforms & Shirts',
 desc='Custom construction crew shirts with your logo and phone number: lightweight long sleeves for hot weather, hoodies and safety vests. Free design in 24 hours.',
 h1='Custom construction shirts with <em>your logo</em>',
 intro='Matching shirts turn a construction crew into advertising on every job site. Lightweight long sleeves for hot weather, hoodies for cold starts, and a branded vest over the top.',
@@ -43,7 +43,8 @@ sections=[
 ('Why crews wear long sleeves','<p>Sun, scrapes and a professional look. Read <a href="/guides/why-construction-and-trade-crews-wear-long-sleeves">why trade crews wear long sleeves</a> and <a href="/guides/what-to-wear-on-a-construction-site">what to wear on a construction site</a>.</p>'),
 ('How to order','<p><a href="#design">Send your logo</a> and crew size for a free design within 24 hours, with no setup fees. Delivery usually takes 15 to 20 days after approval and deposit. See <a href="/guides/how-to-uniform-a-trade-crew">how to uniform a trade crew</a>.</p>'),
 ],
-faqs=[('Where can I get custom construction shirts with my logo?','CrewWear Custom makes construction crew shirts, hoodies and vests with your logo and phone number. Send your logo for a free design.'),
+faqs=[('What is a good construction worker uniform?','A construction worker uniform is usually a lightweight, moisture-wicking long sleeve or tee with the company logo, a hoodie for cold starts, a cap and a branded vest. CrewWear Custom makes all of these with your logo and phone number, with a free design in 24 hours.'),
+('Where can I get custom construction shirts with my logo?','CrewWear Custom makes construction crew shirts, hoodies and vests with your logo and phone number. Send your logo for a free design.'),
 ('What are the best work shirts for construction in hot weather?','Lightweight, moisture-wicking long sleeves cover the arms from sun while staying breathable.'),
 ('Can I get matching shirts and vests for a construction crew?','Yes. Shirts, hoodies, caps and a neon vest can all carry the same logo and colours.'),
 ('Are your safety vests certified?','Our neon vest is for visibility and branding. If your site requires a certified vest, tell us before you order.')]),

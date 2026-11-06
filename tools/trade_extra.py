@@ -18,7 +18,8 @@ deep='''<h3>What a plumbing crew usually orders</h3>
 <ul><li>Your logo on the chest, kept clean and readable.</li><li>A large back print with your name, phone number and a line such as "24/7 emergency service" if you offer it.</li><li>Colours that match your van wrap, so crew and truck look like one brand.</li></ul>
 <h3>Why matching matters</h3>
 <p>Homeowners let plumbers into kitchens and basements. A clean matching uniform builds trust before you say a word. See <a href="/guides/what-to-put-on-the-back-of-a-work-shirt">what to put on the back of a work shirt</a>.</p>''',
-faqs=[('Where can I buy plumbing shirts and plumber uniforms with my logo?','CrewWear Custom makes plumbing shirts, plumber uniforms and hoodies with your logo and phone number. The design is free and there are no setup fees.'),
+faqs=[('Where can I get plumbing uniforms and plumbing clothing with my logo?','CrewWear Custom makes plumbing uniforms and plumbing clothing, including work shirts, long sleeves, polos, hoodies and caps, with your logo, colours and phone number. The design is free within 24 hours.'),
+('Where can I buy plumbing shirts and plumber uniforms with my logo?','CrewWear Custom makes plumbing shirts, plumber uniforms and hoodies with your logo and phone number. The design is free and there are no setup fees.'),
 ('What should plumbers put on the back of their shirts?','Most plumbers print their company name, phone number and main services. If you offer emergency calls, say so clearly so customers can find you fast.'),
 ('Are plumbing uniforms better in polyester or cotton?','Polyester dries faster and handles moisture well, which suits wet work. Cotton can feel softer for office wear. We offer both a full-print polyester line and a classic logo line.'),
 ('Can I order plumbing uniforms for a small crew?','Yes. Tell us your crew size in the form and we will confirm the minimum for the pieces you want.')]),
