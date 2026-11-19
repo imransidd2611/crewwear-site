@@ -21,9 +21,9 @@ faqs=[('How do uniform rental services work?','They supply, launder and replace 
 ('Can a small business buy custom uniforms instead of renting?','Yes. CrewWear Custom makes uniforms with your logo, colours and phone number, with a free design and no setup fees.')]),
 
 dict(slug='why-construction-and-trade-crews-wear-long-sleeves',
-title='Why construction and trade crews wear long sleeves',
-desc='Why workers on roofs, lawns and job sites wear long sleeve shirts, and what fabric and fit work best in hot weather.',
-h1='Why trade crews wear <em>long sleeves</em>',
+title='Why Do Construction Workers Wear Long Sleeves in the Heat?',
+desc='Why construction workers wear long sleeves in the heat: sun protection, scrapes and a professional look, plus the fabric that stays cooler.',
+h1='Why do construction workers wear <em>long sleeves in the heat</em>?',
 intro='It looks backwards in summer, but long sleeves are standard on outdoor job sites. Here is why, and what to look for.',
 sections=[
 ('The reasons','''<ul>

@@ -1,11 +1,12 @@
 # Two pillar guides aimed at low-competition phrases found in SERP research. No prices, no unverified claims.
 MORE2=[
 dict(slug='sublimated-work-shirts-for-contractors',
-title='Sublimated work shirts for contractors',
+title='Sublimation Work Uniforms & Sublimated Work Shirts',
 desc='What full-print sublimated work shirts are, who they suit (HVAC, plumbing, roofing, landscaping, pressure washing) and how to order them with your logo.',
-h1='Sublimated work shirts for <em>contractors</em>',
+h1='Sublimation work uniforms: sublimated work shirts for <em>contractors</em>',
 intro='Sublimated shirts carry your design edge to edge, in any number of colours, and the print is part of the fabric. Here is what they are and who they suit.',
 sections=[
+('What are sublimation work uniforms?','<p>Sublimation work uniforms are work shirts, hoodies and jackets printed with dye sublimation, so the design is part of the polyester fabric instead of sitting on top. Crews use them because the colour covers the whole garment, does not crack or peel, and keeps every person looking like one company.</p>'),
 ('What a sublimated work shirt is','<p>Dye sublimation prints your design with heat so the ink bonds into polyester fibres. Because it prints the whole garment, the design can run across the chest, back, sleeves and sides in as many colours as you like. It works on polyester, not cotton. See <a href="/guides/sublimation-vs-screen-print">sublimation vs screen print</a>.</p>'),
 ('Who it suits','''<ul>
 <li><a href="/roofing">Roofing crews</a>: lightweight long sleeves with a big back print for the sun.</li>
@@ -25,7 +26,8 @@ sections=[
 </ul>
 <p>See <a href="/gallery">finished pieces</a>, then <a href="#design">send your logo</a> for a free design in 24 hours.</p>'''),
 ],
-faqs=[('What is a sublimated work shirt?','A shirt where the design is printed with dye sublimation, so the colour bonds into polyester fibres and covers the garment edge to edge.'),
+faqs=[('What are sublimation work uniforms?','Work uniforms printed with dye sublimation on polyester, so the design is part of the fabric and covers the garment edge to edge. They suit crews that want full-colour logos and matching long sleeves.'),
+('What is a sublimated work shirt?','A shirt where the design is printed with dye sublimation, so the colour bonds into polyester fibres and covers the garment edge to edge.'),
 ('Can sublimated shirts be printed on cotton?','No. Sublimation works on polyester. Cotton garments use other print methods.'),
 ('Do sublimated shirts have a setup fee?','Not at CrewWear Custom. There are no setup fees, and the design is free with no obligation.')]),
 
