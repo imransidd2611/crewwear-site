@@ -6,5 +6,7 @@ window.CW_CONFIG = {
   bookingUrl: "",
   // Optional analytics
   ga4: "G-48DB57DB1E",        // e.g. G-XXXXXXXXXX
+  // Optional: business WhatsApp number, digits only with country code (e.g. 15551234567). Shows a Chat on WhatsApp button.
+  whatsapp: "",
   metaPixel: ""   // e.g. 1234567890
 };

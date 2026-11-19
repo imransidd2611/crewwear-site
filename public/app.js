@@ -1,8 +1,13 @@
 (function(){
 var C=window.CW_CONFIG||{};
 // analytics
-if(C.ga4){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+C.ga4;document.head.appendChild(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",C.ga4)}
+if(C.ga4){window.addEventListener("load",function(){setTimeout(function(){var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+C.ga4;document.head.appendChild(s)},1200)});window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag("js",new Date());gtag("config",C.ga4)}
 if(C.metaPixel){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init",C.metaPixel);fbq("track","PageView")}
+// lead-intent events
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a");if(!a||!window.gtag)return;var h=a.getAttribute("href")||"";if(h==="#design"||h.indexOf("#design")>-1)gtag("event","cta_click",{page:location.pathname,label:(a.textContent||"").trim().slice(0,40)})});
+document.addEventListener("focusin",function(e){var f=e.target.closest&&e.target.closest("form.lead-form");if(f&&!f.dataset.started){f.dataset.started="1";if(window.gtag)gtag("event","form_start",{page:location.pathname})}});
+// optional WhatsApp button (set whatsapp in config.js, digits only with country code)
+if(C.whatsapp){var wa=document.createElement("a");wa.href="https://wa.me/"+String(C.whatsapp).replace(/\D/g,"")+"?text="+encodeURIComponent("Hi, I'd like a free design for my crew.");wa.target="_blank";wa.rel="noopener";wa.className="btn btn-o";wa.textContent="Chat on WhatsApp";wa.style.cssText="position:fixed;right:14px;bottom:74px;z-index:50";wa.addEventListener("click",function(){if(window.gtag)gtag("event","whatsapp_click")});document.body.appendChild(wa)}
 // booking buttons
 document.querySelectorAll("[data-book]").forEach(function(a){if(C.bookingUrl){a.href=C.bookingUrl;a.hidden=false}else a.hidden=true});
 // forms
