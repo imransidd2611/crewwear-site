@@ -177,3 +177,23 @@ footer li{list-style:none;margin-bottom:9px}
 .flip.on .pic .bk{opacity:1}
 .flip.on .pic img:first-child{opacity:0}
 .flip:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:14px}
+
+/* fix pass 2: pakketten, printsectie, productkaarten, uitgeknipte foto's */
+.bundle{padding-top:26px}.bundle .tag{position:static;display:inline-block;margin:0 0 12px}
+.flip .pic img{background:transparent}
+.flip .pic{border:1px solid #e6e1d6}
+@media(min-width:1000px){.grid.c3:has(> .card:nth-child(4):last-child){grid-template-columns:repeat(4,1fr)}}
+.stat b{white-space:nowrap}
+.gallery img{object-fit:contain;object-position:center;background:linear-gradient(135deg,var(--ice),#fff);padding:10px;aspect-ratio:4/5}
+.detail-wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:center;margin-top:34px;text-align:left}
+.detail-main{background:linear-gradient(135deg,var(--ice),#fff);border:1px solid #e6e1d6;border-radius:20px;padding:18px}
+.detail-main img{width:100%;margin:0;display:block;filter:drop-shadow(0 22px 24px rgba(14,27,44,.22))}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px 22px}
+.detail img{width:120px;height:120px;border-radius:50%;border:3px solid var(--ember);margin:0 0 10px;display:block;object-fit:cover}
+.detail h3{font-size:1.05rem;margin:0 0 4px}.detail p{margin:0;font-size:.95rem}
+@media(max-width:820px){.detail-wrap{grid-template-columns:1fr;gap:26px}.detail-main{max-width:420px;margin:0 auto}.detail img{width:96px;height:96px}}
+
+.bundle .bimg{background:linear-gradient(135deg,var(--ice),#fff);border-radius:12px;height:190px;display:flex;align-items:center;justify-content:center;margin:0 0 14px;overflow:hidden}
+.bundle .bimg img{max-height:100%;max-width:100%;width:auto;height:100%;object-fit:contain;margin:0;padding:8px}
+.bundle{padding-top:22px}
+.detail-main img{aspect-ratio:auto!important;object-fit:contain!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;height:auto!important}
