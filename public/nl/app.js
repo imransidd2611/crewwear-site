@@ -1,4 +1,4 @@
-/* Crew Wear Custom Nederland, winkelwagen, WhatsApp-checkout en logo-voorbeeld. Lichtgewicht, alles in de browser. */
+/* Crew Wear Custom Nederland, winkelwagen, WhatsApp-checkout en digitaal logo ontwerp. Lichtgewicht, alles in de browser. */
 (function () {
   var C = window.CW_NL;
   var eur = function (n) { return "€" + n.toFixed(2).replace(".", ","); };
@@ -65,7 +65,7 @@
       if (i.logo) lines.push("  Logo: " + i.logo);
     });
     lines.push("", "Subtotaal excl. btw: " + eur(t.ex), "Btw 21%: " + eur(t.vat), "Totaal incl. btw: " + eur(t.inc),
-      "", "Ik stuur mijn logo mee in dit gesprek voor het gratis voorbeeld binnen 24 uur.");
+      "", "Ik stuur mijn logo mee in dit gesprek voor het gratis digitaal ontwerp binnen 24 uur.");
     window.open(waLink(lines.join("\n")), "_blank");
   };
   window.CW_addToCart = function (item) { cart.push(item); save(); openCart(); };
@@ -80,11 +80,14 @@
   });
 
   document.querySelectorAll(".flip").forEach(function (b) {
-    b.addEventListener("click", function () {
-      var img=b.querySelector("img"), back=img.getAttribute("src")===b.getAttribute("data-front");
-      img.src=back?b.getAttribute("data-back"):b.getAttribute("data-front");
-      b.querySelector("span").textContent=back?"Achterkant · tik voor voorkant":"Voorkant · tik voor achterkant";
-    });
+    var img=b.querySelector("img"), label=b.querySelector("span");
+    var show=function(back){ img.src=back?b.getAttribute("data-back"):b.getAttribute("data-front");
+      if(label) label.textContent=back?"Achterkant · hover of tik voor voorkant":"Voorkant · hover of tik voor achterkant"; };
+    b.addEventListener("mouseenter",function(){ show(true); });
+    b.addEventListener("mouseleave",function(){ show(false); });
+    b.addEventListener("focus",function(){ show(true); });
+    b.addEventListener("blur",function(){ show(false); });
+    b.addEventListener("click",function(){ show(img.getAttribute("src")===b.getAttribute("data-front")); });
   });
   /* Logo-voorbeeld (configurator) */
   var stage = document.getElementById("stage");
@@ -203,5 +206,5 @@
 
   var df=document.getElementById("design-form");
   if(df){df.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(df);
-   var msg="Hallo Crew Wear Custom, ik wil een gratis voorbeeld.\nNaam: "+d.get("naam")+"\nBedrijf: "+d.get("bedrijf")+"\nWhatsApp: "+d.get("whatsapp")+"\nProduct: "+d.get("product")+"\nPloeg: "+(d.get("ploeg")||"")+"\n"+(d.get("bericht")||"");
-   window.open(waLink(msg),"_blank");});}
+   var msg="Hallo Crew Wear Custom, ik wil een gratis digitaal ontwerp.\nNaam: "+d.get("naam")+"\nBedrijf: "+d.get("bedrijf")+"\nWhatsApp: "+d.get("whatsapp")+"\nProduct: "+d.get("product")+"\nPloeg: "+(d.get("ploeg")||"")+"\n"+(d.get("bericht")||"");
+   window.open("https://wa.me/"+window.CW_NL.whatsapp+"?text="+encodeURIComponent(msg),"_blank");});}
