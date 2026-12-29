@@ -28,7 +28,7 @@
   drawer.className = "drawer";
   drawer.innerHTML = '<div class="scrim"></div><div class="panel"><h2>Winkelwagen</h2><div id="cart-items"></div><div id="cart-total"></div>' +
     '<p class="muted" style="margin:14px 0">Bestellen gaat via WhatsApp. Betaling bespreken we daar, geen online checkout.</p>' +
-    '<button class="btn wa" id="cart-checkout" style="width:100%;justify-content:center">Bestellen via WhatsApp</button>' +
+    '<button class="btn wa" id="cart-checkout" style="width:100%;justify-content:center">Bestel via WhatsApp</button>' +
     '<button class="btn ghost" id="cart-close" style="width:100%;justify-content:center;margin-top:10px">Verder kijken</button></div>';
   document.body.appendChild(drawer);
   drawer.querySelector(".scrim").onclick = closeCart;
@@ -79,6 +79,13 @@
     });
   });
 
+  document.querySelectorAll(".flip").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var img=b.querySelector("img"), back=img.getAttribute("src")===b.getAttribute("data-front");
+      img.src=back?b.getAttribute("data-back"):b.getAttribute("data-front");
+      b.querySelector("span").textContent=back?"Achterkant · tik voor voorkant":"Voorkant · tik voor achterkant";
+    });
+  });
   /* Logo-voorbeeld (configurator) */
   var stage = document.getElementById("stage");
   if (!stage) return;

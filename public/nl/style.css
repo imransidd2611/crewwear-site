@@ -150,3 +150,5 @@ footer li{list-style:none;margin-bottom:9px}
 .design-form label{display:grid;gap:6px;font-weight:700;font-size:15px}
 .design-form input,.design-form select,.design-form textarea{font:inherit;font-weight:500;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--navy)}
 .design-form input:focus,.design-form select:focus,.design-form textarea:focus{outline:2px solid var(--ember);border-color:var(--ember)}
+
+.flip{display:block;width:100%;border:0;background:none;padding:0;cursor:pointer;font:inherit;text-align:center}.flip img{margin:0;aspect-ratio:1/1;object-fit:contain;width:100%}.flip span{display:block;font-size:12px;font-weight:700;color:var(--slate);margin:8px 2px 12px}

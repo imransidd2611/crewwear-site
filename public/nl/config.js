@@ -9,13 +9,17 @@ window.CW_NL = {
   deliveryDays: "10 tot 15 werkdagen na goedkeuring van het ontwerp",
   // Prijs per stuk excl. btw, gebaseerd op pakket van 5 stuks met logo voor- en achterkant.
   products: {
-    hoodie: { name: "Hoodie", pack5ExVat: 179, gsm: "280 GSM", fabric: "Katoen-polyester fleece", imgFront: "/img/fleece-front.webp", imgBack: "/img/fleece-back.webp" },
-    shirt:  { name: "shirt", pack5ExVat: 119, gsm: "180 GSM", fabric: "Katoen", imgFront: "/img/tee-front.webp", imgBack: "/img/tee-back.webp" },
-    polo:   { name: "Polo", pack5ExVat: 149, gsm: "220 GSM", fabric: "Piqué katoen-polyester", imgFront: "/img/polo-front.webp", imgBack: "/img/polo-back.webp" }
+    hoodie: { name: "Hoodie", pack5ExVat: 179, gsm: "280 GSM", fabric: "Katoen-polyester fleece", imgFront: "/img-nl/basic-hoodie-front.webp", imgBack: "/img-nl/basic-hoodie-back.webp" },
+    shirt:  { name: "shirt", pack5ExVat: 119, gsm: "180 GSM", fabric: "Katoen", imgFront: "/img-nl/basic-shirt-front.webp", imgBack: "/img-nl/basic-shirt-back.webp" },
+    polo:   { name: "Polo", pack5ExVat: 149, gsm: "220 GSM", fabric: "Piqué katoen-polyester", imgFront: "/img-nl/sub-polo-front.webp", imgBack: "/img-nl/sub-polo-back.webp" }
   },
   bundles: [
-    { name: "Crewset 5 personen", desc: "Hoodie + shirt per persoon, logo voor en achter", priceExVat: 279 },
-    { name: "Crewset 10 personen", desc: "Hoodie + shirt per persoon, logo voor en achter", priceExVat: 499 }
+    { name: "5 hoodies met logo", desc: "Vijf hoodies met logo", priceExVat: 179 },
+    { name: "5 shirts met logo", desc: "Vijf shirts met logo", priceExVat: 119 },
+    { name: "5 polos met logo", desc: "Vijf polos met logo", priceExVat: 149 },
+    { name: "5 hoodies volledig bedrukt", desc: "Vijf volledig bedrukte hoodies", priceExVat: 199 },
+    { name: "Crewset 5 personen", desc: "Hoodie en shirt per persoon", priceExVat: 279 },
+    { name: "Crewset 10 personen", desc: "Hoodie en shirt per persoon", priceExVat: 499 }
   ],
   colours: [
     { name: "Zwart", hex: "#1b1e24" }, { name: "Navy", hex: "#0E1B2C" },
