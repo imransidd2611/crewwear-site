@@ -1,4 +1,4 @@
-/* Crew Wear Custom Nederland — winkelwagen, WhatsApp-checkout en logo-voorbeeld. Lichtgewicht, alles in de browser. */
+/* Crew Wear Custom Nederland, winkelwagen, WhatsApp-checkout en logo-voorbeeld. Lichtgewicht, alles in de browser. */
 (function () {
   var C = window.CW_NL;
   var eur = function (n) { return "€" + n.toFixed(2).replace(".", ","); };
@@ -27,7 +27,7 @@
   var drawer = document.createElement("div");
   drawer.className = "drawer";
   drawer.innerHTML = '<div class="scrim"></div><div class="panel"><h2>Winkelwagen</h2><div id="cart-items"></div><div id="cart-total"></div>' +
-    '<p class="muted" style="margin:14px 0">Bestellen gaat via WhatsApp. Betaling bespreken we daar — geen online checkout.</p>' +
+    '<p class="muted" style="margin:14px 0">Bestellen gaat via WhatsApp. Betaling bespreken we daar, geen online checkout.</p>' +
     '<button class="btn wa" id="cart-checkout" style="width:100%;justify-content:center">Bestellen via WhatsApp</button>' +
     '<button class="btn ghost" id="cart-close" style="width:100%;justify-content:center;margin-top:10px">Verder kijken</button></div>';
   document.body.appendChild(drawer);
@@ -60,7 +60,7 @@
     var t = totals();
     var lines = ["Hallo Crew Wear Custom, ik wil graag bestellen:", ""];
     cart.forEach(function (i) {
-      lines.push("• " + i.name + " — " + i.detail);
+      lines.push("• " + i.name + ", " + i.detail);
       lines.push("  " + i.qty + " × " + eur(i.priceExVat) + " excl. btw = " + eur(i.priceExVat * i.qty));
       if (i.logo) lines.push("  Logo: " + i.logo);
     });
@@ -113,7 +113,7 @@
   var prodSel = document.getElementById("cfg-product");
   Object.keys(C.products).forEach(function (k) {
     var o = document.createElement("option"); o.value = k;
-    o.textContent = C.products[k].name + " — " + C.products[k].gsm + ", " + C.products[k].fabric;
+    o.textContent = C.products[k].name + ", " + C.products[k].gsm + ", " + C.products[k].fabric;
     prodSel.appendChild(o);
   });
   prodSel.value = state.product;
@@ -179,7 +179,7 @@
       '<div class="row"><span>' + p.name + " × " + state.qty + " (" + eur(per) + ' p.st. excl. btw)</span><span>' + eur(ex) + "</span></div>" +
       '<div class="row"><span>Btw 21%</span><span>' + eur(ex * C.vatRate) + "</span></div>" +
       '<div class="row total"><span>Totaal incl. btw</span><span>' + eur(ex * (1 + C.vatRate)) + "</span></div>" +
-      (ex < C.minimumOrderExVat ? '<p class="warn">Minimumbestelling ' + eur(C.minimumOrderExVat) + " excl. btw — voeg stuks toe of kies een pakket.</p>" : "");
+      (ex < C.minimumOrderExVat ? '<p class="warn">Minimumbestelling ' + eur(C.minimumOrderExVat) + " excl. btw, voeg stuks toe of kies een pakket.</p>" : "");
     return { per: per, ex: ex };
   }
   document.getElementById("cfg-add").onclick = function () {
