@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nl.crewwearcustom.com/sitemap.xml
