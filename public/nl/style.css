@@ -136,3 +136,10 @@ footer li{list-style:none;margin-bottom:9px}
 .final .lead{color:#b9c4d3;margin:12px auto 24px}
 .btn.ghost.light{border-color:#fff;color:#fff}
 .btn.ghost.light:hover{background:#fff;color:var(--navy)}
+
+.prod .fb{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.prod .fb img{margin:0;aspect-ratio:1/1;object-fit:cover;background:linear-gradient(135deg,var(--ice),#fff)}
+.fb-label{display:flex;justify-content:space-between;font-size:12px;font-weight:700;color:var(--slate);margin:6px 2px 12px}
+.dots{display:flex;gap:6px;margin:14px 0 6px}
+.dot{width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);display:inline-block}
+.muted.small{font-size:.88rem}
