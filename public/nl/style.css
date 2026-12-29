@@ -143,3 +143,10 @@ footer li{list-style:none;margin-bottom:9px}
 .dots{display:flex;gap:6px;margin:14px 0 6px}
 .dot{width:20px;height:20px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px var(--line);display:inline-block}
 .muted.small{font-size:.88rem}
+
+.anat{padding-bottom:20px}.anat .wrap{text-align:center}
+.anat img{margin:26px auto 0;border-radius:16px;border:1px solid #e6e1d6;box-shadow:0 20px 40px -26px rgba(14,27,44,.4);width:100%;max-width:860px;object-fit:contain;background:linear-gradient(135deg,var(--ice),#fff)}
+.design-form{display:grid;gap:14px;max-width:620px;margin-top:26px}
+.design-form label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.design-form input,.design-form select,.design-form textarea{font:inherit;font-weight:500;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--navy)}
+.design-form input:focus,.design-form select:focus,.design-form textarea:focus{outline:2px solid var(--ember);border-color:var(--ember)}

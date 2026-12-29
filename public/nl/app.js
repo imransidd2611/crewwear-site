@@ -193,3 +193,8 @@
   };
   drawGarment(); price();
 })();
+
+  var df=document.getElementById("design-form");
+  if(df){df.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(df);
+   var msg="Hallo Crew Wear Custom, ik wil een gratis voorbeeld.\nNaam: "+d.get("naam")+"\nBedrijf: "+d.get("bedrijf")+"\nWhatsApp: "+d.get("whatsapp")+"\nProduct: "+d.get("product")+"\nPloeg: "+(d.get("ploeg")||"")+"\n"+(d.get("bericht")||"");
+   window.open(waLink(msg),"_blank");});}
