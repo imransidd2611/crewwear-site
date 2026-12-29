@@ -169,3 +169,11 @@ footer li{list-style:none;margin-bottom:9px}
 .anat-img{max-width:760px;margin:26px auto 0;border-radius:16px;overflow:hidden;border:1px solid #e6e1d6;box-shadow:0 20px 40px -26px rgba(14,27,44,.4);background:#fff}
 .anat-img img{margin:0;width:100%;max-width:none;border:0;border-radius:0;box-shadow:none;aspect-ratio:4/4.35;object-fit:cover;object-position:center 88%}
 @media(max-width:640px){.hero-trio{gap:8px}.hero-trio figure{padding:6px;border-radius:14px}.hero-trio figcaption{font-size:11px}}
+
+/* Voorkant en achterkant wisselen, zoals op de US site */
+.flip .pic{position:relative;aspect-ratio:1/1;background:linear-gradient(135deg,var(--ice),#fff);border-radius:14px;overflow:hidden}
+.flip .pic img{position:absolute;inset:3%;width:94%;height:94%;margin:0;aspect-ratio:auto;object-fit:contain;transition:opacity .3s}
+.flip .pic .bk{opacity:0}
+.flip.on .pic .bk{opacity:1}
+.flip.on .pic img:first-child{opacity:0}
+.flip:focus-visible{outline:2px solid var(--ember);outline-offset:3px;border-radius:14px}

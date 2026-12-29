@@ -79,15 +79,37 @@
     });
   });
 
+  /* Product foto: voorkant en achterkant, vloeiend wisselen bij hover (desktop) of tik (telefoon) */
+  var canHover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
+  /* Achterkanten die nog niet bij de voorkant passen (andere bedrijfsnaam): geen hover tot de nieuwe foto er staat. Haal de naam uit deze lijst zodra de achterkant is vervangen. */
+  var UNPAIRED = ["basic-hoodie-back", "basic-shirt-back", "sub-hoodie-back", "sub-polo-back", "vest-back"];
   document.querySelectorAll(".flip").forEach(function (b) {
-    var img=b.querySelector("img"), label=b.querySelector("span");
-    var show=function(back){ img.src=back?b.getAttribute("data-back"):b.getAttribute("data-front");
-      if(label) label.textContent=back?"Achterkant · hover of tik voor voorkant":"Voorkant · hover of tik voor achterkant"; };
-    b.addEventListener("mouseenter",function(){ show(true); });
-    b.addEventListener("mouseleave",function(){ show(false); });
-    b.addEventListener("focus",function(){ show(true); });
-    b.addEventListener("blur",function(){ show(false); });
-    b.addEventListener("click",function(){ show(img.getAttribute("src")===b.getAttribute("data-front")); });
+    var front = b.querySelector("img"), label = b.querySelector("span");
+    var backName = (b.getAttribute("data-back") || "").split("/").pop().replace(".webp", "");
+    if (UNPAIRED.indexOf(backName) !== -1) {
+      var solo = document.createElement("div"); solo.className = "pic";
+      b.insertBefore(solo, front); solo.appendChild(front);
+      b.removeAttribute("data-back"); b.style.cursor = "default"; label.textContent = "Voorkant"; return;
+    }
+    var back = front.cloneNode(false);
+    back.src = b.getAttribute("data-back"); back.className = "bk"; back.loading = "lazy";
+    back.alt = (front.alt || "").replace("voorkant", "achterkant");
+    var pic = document.createElement("div"); pic.className = "pic";
+    b.insertBefore(pic, front); pic.appendChild(front); pic.appendChild(back);
+    var preload = new Image(); preload.src = back.src;
+    function set(on) {
+      b.classList.toggle("on", on);
+      label.textContent = on ? (canHover ? "Achterkant" : "Achterkant · tik voor voorkant") : (canHover ? "Voorkant · beweeg erover voor achterkant" : "Voorkant · tik voor achterkant");
+    }
+    set(false);
+    if (canHover) {
+      b.addEventListener("mouseenter", function () { set(true); });
+      b.addEventListener("mouseleave", function () { set(false); });
+      b.addEventListener("focus", function () { set(true); });
+      b.addEventListener("blur", function () { set(false); });
+    } else {
+      b.addEventListener("click", function () { set(!b.classList.contains("on")); });
+    }
   });
   /* Logo-voorbeeld (configurator) */
   var stage = document.getElementById("stage");
