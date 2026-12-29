@@ -22,7 +22,12 @@ export default {
       if (!shared && !url.pathname.startsWith('/nl/')) {
         url.pathname = '/nl' + (url.pathname === '/' ? '/index.html' : url.pathname);
         if (!/\.[a-z0-9]+$/i.test(url.pathname)) url.pathname += '.html';
-        return env.ASSETS.fetch(new Request(url.toString(), request));
+        const res = await env.ASSETS.fetch(new Request(url.toString(), request));
+        if (res.status >= 300 && res.status < 400 && res.headers.get('location')) {
+          const loc = new URL(res.headers.get('location'), url);
+          return env.ASSETS.fetch(new Request(loc.toString(), request));
+        }
+        return res;
       }
     }
 
