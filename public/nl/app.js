@@ -226,6 +226,8 @@
   drawGarment(); price();
 })();
 
+  var nt=document.querySelector(".notes-toggle");
+  if(nt){nt.addEventListener("click",function(){var f=document.querySelector(".notes-field");f.hidden=!f.hidden;nt.setAttribute("aria-expanded",String(!f.hidden));if(!f.hidden){var t=f.querySelector("textarea");if(t)t.focus();}});}
   var df=document.getElementById("design-form");
   if(df){df.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(df);
    var msg="Hallo Crew Wear Custom, ik wil een gratis digitaal ontwerp.\nNaam: "+d.get("naam")+"\nBedrijf: "+d.get("bedrijf")+"\nWhatsApp: "+d.get("whatsapp")+"\nProduct: "+d.get("product")+"\nPloeg: "+(d.get("ploeg")||"")+"\n"+(d.get("bericht")||"");

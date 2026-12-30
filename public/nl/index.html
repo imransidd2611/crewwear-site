@@ -117,16 +117,22 @@
 <section id="voorbeeld"><div class="wrap">
 <p class="eyebrow">Gratis digitaal ontwerp</p>
 <h2>Ontvang je gratis digitaal ontwerp <span class="accent">vandaag</span></h2>
-<p class="lead">Vul dit in en we sturen je binnen 24 uur een digitaal ontwerp via WhatsApp. Vrijblijvend, geen opstartkosten.</p>
+<p class="lead">Vertel ons wie je bent en we sturen je binnen 24 uur een digitaal ontwerp via WhatsApp. Vrijblijvend.</p>
+<div class="form-checks"><span>Gratis digitaal ontwerp, vrijblijvend</span><span>Ontwerp binnen 24 uur</span><span>Pas betalen als jij zegt dat het klopt</span></div>
 <form id="design-form" class="design-form">
-<label>Je naam<input name="naam" required autocomplete="name"></label>
-<label>Bedrijfsnaam<input name="bedrijf" required autocomplete="organization"></label>
-<label>WhatsApp nummer<input name="whatsapp" required inputmode="tel" autocomplete="tel"></label>
-<label>Wat wil je?<select name="product"><option>DTF hoodie met logo</option><option>Sublimatie hoodie volledig bedrukt</option><option>DTF shirt met logo voor en achter</option><option>DTF polo met logo</option><option>Crewset voor de hele ploeg</option><option>Ik weet het nog niet, adviseer mij</option></select></label>
+<div class="fgrid">
+<label>Je naam<input name="naam" required autocomplete="name" placeholder="Jan de Vries"></label>
+<label>Bedrijfsnaam<input name="bedrijf" required autocomplete="organization" placeholder="De Vries Installatie"></label>
+<label>WhatsApp nummer<input name="whatsapp" required inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78"></label>
 <label>Hoeveel man in je ploeg?<input name="ploeg" inputmode="numeric" placeholder="Bijvoorbeeld 5"></label>
-<label>Vertel kort wat je zoekt<textarea name="bericht" rows="3" placeholder="Bijvoorbeeld: hoodies in navy met ons logo groot op de rug"></textarea></label>
-<button class="btn" type="submit">Stuur mijn gratis digitaal ontwerp</button>
-<p class="muted small">Je gegevens gebruiken we alleen om je digitale ontwerp te sturen. Levering in heel Nederland, levertijd bevestigen we vooraf via WhatsApp.</p>
+</div>
+<label>Wat wil je?<select name="product"><option>DTF hoodie met logo</option><option>Sublimatie hoodie volledig bedrukt</option><option>DTF shirt met logo voor en achter</option><option>DTF polo met logo</option><option>Crewset voor de hele ploeg</option><option>Ik weet het nog niet, adviseer mij</option></select></label>
+<button class="notes-toggle" type="button" aria-expanded="false">Opmerking toevoegen (optioneel)</button>
+<label class="notes-field" hidden>Vertel kort wat je zoekt<textarea name="bericht" rows="3" placeholder="Bijvoorbeeld: hoodies in navy met ons logo groot op de rug"></textarea></label>
+<button class="btn big" type="submit">Stuur mijn gratis digitaal ontwerp &rarr;</button>
+<p class="reply-line">Binnen 24 uur reageren we met je ontwerp.</p>
+<ol class="form-steps"><li>We bekijken je bedrijf en logo.</li><li>We maken je digitale ontwerp.</li><li>Je krijgt het binnen 24 uur via WhatsApp.</li><li>Aanpassen kan, voordat je besluit te bestellen.</li></ol>
+<p class="muted small">Je gegevens gebruiken we alleen om je digitale ontwerp te sturen. Levertijd bevestigen we vooraf via WhatsApp.</p>
 </form></div></section>
 <section class="sand"><div class="wrap"><p class="eyebrow">Veelgestelde vragen</p><h2>Vragen, <span class="accent">beantwoord</span></h2><details><summary>Moet ik meteen 100 stuks bestellen?</summary><p class='muted'>Nee. Onze pakketten zijn gemaakt voor kleine ploegen, bijvoorbeeld 5 hoodies voor €179 excl. btw. Nabestellen voor een nieuwe medewerker kan in dezelfde stijl.</p></details><details><summary>Hoe snel krijg ik een digitaal ontwerp?</summary><p class='muted'>Stuur je logo via WhatsApp en je krijgt binnen 24 uur een gratis digitaal ontwerp. Pas na jouw akkoord gaan we produceren.</p></details><details><summary>Hoe betaal ik?</summary><p class='muted'>Betaling bespreken we op WhatsApp, met een nette factuur voor je boekhouding. Er is geen online checkout.</p></details><details><summary>Kan ik maten mixen?</summary><p class='muted'>Ja. Kies op de ontwerppagina een startmaat en geef de matenmix per persoon door op WhatsApp.</p></details><details><summary>Leveren jullie in heel Nederland?</summary><p class='muted'>Ja, levering in heel Nederland. De levertijd bevestigen we bij je bestelling op WhatsApp.</p></details></div></section>
 </main>
@@ -146,5 +152,5 @@
 </div></footer>
 <a class="wa-float" data-wa="Hallo Crew Wear Custom, ik wil graag een gratis digitaal ontwerp van mijn logo op bedrijfskleding." href="#">WhatsApp ons</a>
 <script src="/config.js"></script>
-<script src="/app.js?v=9"></script>
+<script src="/app.js?v=10"></script>
 </body></html>
