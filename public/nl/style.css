@@ -249,3 +249,4 @@ section:is(:not([class]),.anat,.hero) + section:is(:not([class]),.anat,.final){p
 .proof.full .photos img:nth-child(n+5){display:block}
 @media(max-width:900px){.proof.full .photos{grid-template-columns:repeat(2,1fr)}}
 .hero .lead{margin-top:16px}
+@media(max-width:560px){.wa-float{padding:10px 14px;font-size:13px;right:12px;bottom:12px}body{padding-bottom:0}}
