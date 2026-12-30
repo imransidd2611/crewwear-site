@@ -145,7 +145,7 @@
   var prodSel = document.getElementById("cfg-product");
   Object.keys(C.products).forEach(function (k) {
     var o = document.createElement("option"); o.value = k;
-    o.textContent = C.products[k].name + ", " + C.products[k].gsm + ", " + C.products[k].fabric;
+    o.textContent = [C.products[k].name, C.products[k].gsm, C.products[k].fabric].filter(Boolean).join(", ");
     prodSel.appendChild(o);
   });
   prodSel.value = state.product;

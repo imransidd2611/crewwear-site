@@ -9,9 +9,9 @@ window.CW_NL = {
   deliveryDays: "10 tot 15 werkdagen na goedkeuring van het ontwerp",
   // Prijs per stuk excl. btw, gebaseerd op pakket van 5 stuks met logo voor- en achterkant.
   products: {
-    hoodie: { name: "Hoodie", pack5ExVat: 179, gsm: "280 GSM", fabric: "Katoen-polyester fleece", imgFront: "/img-nl/basic-hoodie-front.webp", imgBack: "/img-nl/basic-hoodie-back.webp" },
-    shirt:  { name: "shirt", pack5ExVat: 119, gsm: "180 GSM", fabric: "Katoen", imgFront: "/img-nl/basic-shirt-front.webp", imgBack: "/img-nl/basic-shirt-back.webp" },
-    polo:   { name: "Polo", pack5ExVat: 149, gsm: "220 GSM", fabric: "Piqué katoen-polyester", imgFront: "/img-nl/sub-polo-front.webp", imgBack: "/img-nl/sub-polo-back.webp" }
+    hoodie: { name: "Hoodie", pack5ExVat: 179, gsm: "", fabric: "Fleece", imgFront: "/img-nl/basic-hoodie-front.webp", imgBack: "/img-nl/basic-hoodie-back.webp" },
+    shirt:  { name: "shirt", pack5ExVat: 119, gsm: "", fabric: "Katoen", imgFront: "/img-nl/basic-shirt-front.webp", imgBack: "/img-nl/basic-shirt-back.webp" },
+    polo:   { name: "Polo", pack5ExVat: 149, gsm: "", fabric: "Katoen piqué", imgFront: "/img-nl/dtf-polo-front.webp", imgBack: "/img-nl/dtf-polo-back.webp" }
   },
   bundles: [
     { name: "5 hoodies met logo", desc: "Vijf hoodies met logo", priceExVat: 179 },

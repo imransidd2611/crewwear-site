@@ -11,7 +11,7 @@ h2{font-size:clamp(26px,4.4vw,42px);font-weight:800;margin-bottom:12px}
 h3{font-size:1.1rem;font-weight:700}
 .accent{font-family:Lora,serif;font-style:italic;font-weight:600;color:var(--ember)}
 .lead{font-size:18px;color:var(--slate);max-width:640px}
-section{padding:64px 0}
+section{padding:52px 0}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:var(--ember);margin-bottom:12px}
 /* top bar + nav — matched to US site */
 .top{background:var(--navy);color:#fff;font-size:13px;text-align:center;padding:8px 12px;overflow:hidden;height:34px}
@@ -116,7 +116,7 @@ footer li{list-style:none;margin-bottom:9px}
  .nav nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px 24px;border-bottom:1px solid var(--line)}
  .nav nav.open{display:flex}
  .burger{display:block}
- section{padding:52px 0}
+ section{padding:40px 0}
 }
 @media(max-width:560px){.grid.c3,.grid.c4,.grid.c2{grid-template-columns:1fr}.nav .btn{display:none}}
 
@@ -201,3 +201,6 @@ footer li{list-style:none;margin-bottom:9px}
 .gallery.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
 .gallery.photos img{aspect-ratio:3/4;object-fit:cover;padding:0;background:#e9edf2;border-radius:16px;width:100%;margin:0}
 @media(max-width:700px){.gallery.photos{grid-template-columns:repeat(2,1fr);gap:10px}}
+
+.grid.c3:has(> .card:nth-child(5):last-child){grid-template-columns:repeat(3,1fr)}
+.card .price{padding-top:10px}
