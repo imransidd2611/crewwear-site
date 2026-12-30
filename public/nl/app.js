@@ -82,7 +82,7 @@
   /* Product foto: voorkant en achterkant, vloeiend wisselen bij hover (desktop) of tik (telefoon) */
   var canHover = window.matchMedia && window.matchMedia("(hover: hover)").matches;
   /* Achterkanten die nog niet bij de voorkant passen (andere bedrijfsnaam): geen hover tot de nieuwe foto er staat. Haal de naam uit deze lijst zodra de achterkant is vervangen. */
-  var UNPAIRED = ["basic-hoodie-back", "basic-shirt-back", "sub-hoodie-back", "sub-polo-back", "vest-back"];
+  var UNPAIRED = [];
   document.querySelectorAll(".flip").forEach(function (b) {
     var front = b.querySelector("img"), label = b.querySelector("span");
     var backName = (b.getAttribute("data-back") || "").split("/").pop().replace(".webp", "");
