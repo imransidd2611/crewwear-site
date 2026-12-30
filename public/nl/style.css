@@ -11,7 +11,7 @@ h2{font-size:clamp(26px,4.4vw,42px);font-weight:800;margin-bottom:12px}
 h3{font-size:1.1rem;font-weight:700}
 .accent{font-family:Lora,serif;font-style:italic;font-weight:600;color:var(--ember)}
 .lead{font-size:18px;color:var(--slate);max-width:640px}
-section{padding:52px 0}
+section{padding:56px 0}
 .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:var(--ember);margin-bottom:12px}
 /* top bar + nav — matched to US site */
 .top{background:var(--navy);color:#fff;font-size:13px;text-align:center;padding:8px 12px;overflow:hidden;height:34px}
@@ -202,7 +202,7 @@ footer li{list-style:none;margin-bottom:9px}
 .gallery.photos img{aspect-ratio:3/4;object-fit:cover;padding:0;background:#e9edf2;border-radius:16px;width:100%;margin:0}
 @media(max-width:700px){.gallery.photos{grid-template-columns:repeat(2,1fr);gap:10px}}
 
-.grid.c3:has(> .card:nth-child(5):last-child){grid-template-columns:repeat(3,1fr)}
+@media(min-width:901px){.grid.c3:has(> .card:nth-child(5):last-child){grid-template-columns:repeat(3,1fr)}}
 .card .price{padding-top:10px}
 
 /* ontwerpformulier, zelfde opzet als de US site */
@@ -222,3 +222,30 @@ footer li{list-style:none;margin-bottom:9px}
 .form-steps{margin:6px auto 0;padding-left:20px;color:var(--slate);display:grid;gap:6px;width:max-content;max-width:100%}
 .design-form .small{margin:6px 0 0}
 @media(max-width:700px){.design-form{padding:20px}.design-form .fgrid{grid-template-columns:1fr}.form-steps{width:auto}}
+
+/* ritme: gelijke witruimte, geen dubbele padding tussen secties met dezelfde achtergrond */
+.anat{padding-bottom:56px}
+section:is(:not([class]),.anat,.hero) + section:is(:not([class]),.anat,.final){padding-top:0}
+:is(.sand,.why) + :is(.sand,.why){padding-top:0}
+.anat .wrap{text-align:left}
+.anat .lead,.anat p{margin-left:0;margin-right:0;max-width:760px}
+.anat h2{margin-left:0}
+/* mobiel: header past op 390 breed */
+@media(max-width:560px){
+ header.nav{padding:0}
+ .nav{gap:10px;padding:0 14px}
+ .logo{font-size:16px;gap:8px}.logo i{width:30px;height:30px}
+ .cart-btn{padding:8px 12px;font-size:13px}
+ .burger{margin-left:auto}
+}
+.h2like{font-size:clamp(26px,4.4vw,42px);margin-bottom:12px}
+
+.anat .lead,.anat .wrap>p{margin-left:0!important;margin-right:0!important;text-align:left!important}
+#productie .photos img:nth-child(n+5){display:none}
+@media(max-width:700px){#productie .photos img:nth-child(n+5){display:none}}
+.proof .photos{grid-template-columns:repeat(4,1fr)}
+@media(max-width:900px){.proof .photos{grid-template-columns:repeat(2,1fr)}}
+.proof.full .photos{grid-template-columns:repeat(3,1fr)}
+.proof.full .photos img:nth-child(n+5){display:block}
+@media(max-width:900px){.proof.full .photos{grid-template-columns:repeat(2,1fr)}}
+.hero .lead{margin-top:16px}
